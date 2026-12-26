@@ -9,8 +9,6 @@ Here are some ideas to get you started:
 - I’m currently working on Platform Architecture leveraging python, nodeJS, GitHub, Terraform and AWS.
 - ✏️ Some things I've created:
   - [pod2book](https://pod2book.com) tool that converts podcasts to eBooks using the OpenAI Whisper model. This tool is handy for the neurodivergent, deaf/hard of hearing, or people that just like to read.
-  - [GitHub Security Audit Tool](https://github.com/EISMGard/github-audit-tool)
-  - [GitHub Enterprise License Alert](https://github.com/EISMGard/github-enterprise-license-alert)
   - [EISMGard Company](https://www.eismgard.com)
   - [Website](https://benfran.com)
   - [LinkedIn](https://www.linkedin.com/in/benfrancom/)
@@ -19,9 +17,7 @@ Here are some ideas to get you started:
 - 💻 Open Source Contributions:
   - [Grafana contributor](https://github.com/grafana/grafana-github-actions/commits?author=bfrancom)
   - [Backstage.io contributor](https://github.com/backstage/backstage/pull/24137/commits)
-  - [GitHub Security Audit Tool](https://github.com/EISMGard/github-audit-tool)
   - [GitHub Gists](https://gist.github.com/bfrancom)
-  - [StackOverflow Answers](https://stackoverflow.com/users/7016129/ben-francom)
   - [ClerkCount Android App](https://github.com/bfrancom/ClerkCount)
 - Fun Facts:
   - I wrote an [Android](https://github.com/bfrancom/ClerkCount) app a long while ago
